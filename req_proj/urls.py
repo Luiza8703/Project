@@ -17,13 +17,9 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path, include
-from req_app.views import style_page
 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('req/', include('req_app.urls')),
-    path('style/', style_page),
-    path('board/', include('board.urls')),
     path('articles/', include('articles.urls')),
 ]
